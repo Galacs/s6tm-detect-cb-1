@@ -3589,6 +3589,170 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_Push"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Push_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+24V"
 			(power global)
 			(pin_numbers
@@ -4262,6 +4426,18 @@
 		(uuid "663d2813-d59f-4264-aa24-86361cecc40f")
 	)
 	(rectangle
+		(start 129.54 143.51)
+		(end 158.75 171.45)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "96735e83-a216-4bcf-b530-405f1ec45ede")
+	)
+	(rectangle
 		(start 74.93 162.56)
 		(end 127 195.58)
 		(stroke
@@ -4294,6 +4470,18 @@
 			)
 		)
 		(uuid "4a0ec9ca-e96d-4d73-8ca4-1b98278767c5")
+	)
+	(text "Buttons"
+		(exclude_from_sim no)
+		(at 150.114 168.402 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(thickness 0.508)
+				(bold yes)
+			)
+		)
+		(uuid "89344a98-4620-4172-a438-7f8945fccf5c")
 	)
 	(text "CAN Transceiver"
 		(exclude_from_sim no)
@@ -4428,6 +4616,12 @@
 		(uuid "6824e0fd-d6aa-43bc-b8e8-b1381124986e")
 	)
 	(junction
+		(at 133.35 161.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "719b752e-a6fa-4dcc-aa8a-4e2c169da3c3")
+	)
+	(junction
 		(at 166.37 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4492,6 +4686,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ee74bb0f-bbe0-400c-8962-d8d9026d2d3e")
+	)
+	(junction
+		(at 133.35 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f42c6590-86f5-41f2-956e-f7ce7188114e")
 	)
 	(junction
 		(at 212.09 41.91)
@@ -4647,6 +4847,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 154.94) (xy 135.89 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06be5a15-b9d2-4d53-8add-ddea6b5e16c0")
+	)
+	(wire
+		(pts
 			(xy 50.8 170.18) (xy 50.8 167.64)
 		)
 		(stroke
@@ -4744,6 +4954,16 @@
 			(type default)
 		)
 		(uuid "1ace6e8a-0241-400d-83e3-a22066938e7f")
+	)
+	(wire
+		(pts
+			(xy 146.05 154.94) (xy 156.21 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b7c7978-729e-4cbe-8661-9694e526581b")
 	)
 	(wire
 		(pts
@@ -4877,6 +5097,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 161.29) (xy 135.89 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36683b56-fe7b-4a07-9cb1-336736ed56a0")
+	)
+	(wire
+		(pts
 			(xy 60.96 177.8) (xy 66.04 177.8)
 		)
 		(stroke
@@ -5007,6 +5237,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 148.59) (xy 133.35 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51046ed9-860d-42e7-a6d7-d9f358a64d07")
+	)
+	(wire
+		(pts
 			(xy 107.95 168.91) (xy 107.95 170.18)
 		)
 		(stroke
@@ -5014,6 +5254,16 @@
 			(type default)
 		)
 		(uuid "52fda6c8-50f4-4c82-b24c-3ea0d33e28a9")
+	)
+	(wire
+		(pts
+			(xy 133.35 161.29) (xy 133.35 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55e56127-b59f-4684-9042-1b97f64d0a91")
 	)
 	(wire
 		(pts
@@ -5244,6 +5494,16 @@
 			(type default)
 		)
 		(uuid "6c7939ef-68d1-4eac-9355-21a5f9b9f243")
+	)
+	(wire
+		(pts
+			(xy 146.05 148.59) (xy 156.21 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d111e42-0374-4d7e-8a35-84247d92e2f8")
 	)
 	(wire
 		(pts
@@ -5497,6 +5757,16 @@
 	)
 	(wire
 		(pts
+			(xy 135.89 148.59) (xy 133.35 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9612872b-7856-4717-998d-32b5f9d4b435")
+	)
+	(wire
+		(pts
 			(xy 154.94 181.61) (xy 160.02 181.61)
 		)
 		(stroke
@@ -5534,6 +5804,16 @@
 			(type default)
 		)
 		(uuid "9c800ac7-8d66-43a0-8878-5be6289fc8ef")
+	)
+	(wire
+		(pts
+			(xy 146.05 161.29) (xy 156.21 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e443bf4-9eb1-4307-9506-b2d3d00c0817")
 	)
 	(wire
 		(pts
@@ -5774,6 +6054,16 @@
 			(type default)
 		)
 		(uuid "c2af20d4-39e2-49e8-b4d4-7767e9be539f")
+	)
+	(wire
+		(pts
+			(xy 133.35 163.83) (xy 133.35 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5c020d1-7a86-4172-afc4-bcee9d2bf682")
 	)
 	(wire
 		(pts
@@ -6055,6 +6345,16 @@
 		)
 		(uuid "1f7abef0-82a4-427f-8f03-cb10298cc91e")
 	)
+	(label "BTN"
+		(at 156.21 148.59 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2b5f684c-eca2-4409-a5f5-f3a1f631d9c7")
+	)
 	(label "CAN_TX"
 		(at 78.74 176.53 0)
 		(effects
@@ -6155,6 +6455,16 @@
 		)
 		(uuid "8ad100aa-9e23-4258-a4bb-266c76ea9d6c")
 	)
+	(label "BOOT"
+		(at 156.21 154.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8b898882-3f1d-4522-83f2-d9c64a95f4d2")
+	)
 	(label "XTAL_N"
 		(at 160.02 181.61 180)
 		(effects
@@ -6174,6 +6484,16 @@
 			(justify left bottom)
 		)
 		(uuid "b4e22299-1a5a-400b-a757-944b35c0088d")
+	)
+	(label "CHIP_PU"
+		(at 156.21 161.29 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d0003ee8-7a7a-47d2-a549-5888098b6776")
 	)
 	(label "XTAL_P"
 		(at 130.81 181.61 0)
@@ -8300,6 +8620,130 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 140.97 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "446e0972-c535-43bb-aa9e-5ab125d4503d")
+		(property "Reference" "SW3"
+			(at 140.97 150.368 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 140.97 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_TS-1088-xR020"
+			(at 140.97 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 140.97 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XUNPU"
+			(at 140.97 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TS-1088-AR02016"
+			(at 140.97 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Y"
+			(at 140.97 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C720477"
+			(at 140.97 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "312a5ede-cbd2-4637-870a-e11b85bfe5eb")
+		)
+		(pin "1"
+			(uuid "de6f0cd8-40ca-4544-95f4-190e4657fb00")
+		)
+		(instances
+			(project "s6tm-detect-cb-1"
+				(path "/1846f3c6-ffaf-40d5-89d3-8a1147a24415"
+					(reference "SW3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 107.95 173.99 0)
 		(mirror x)
@@ -9703,6 +10147,130 @@
 			(project "s6tm-detect-cb-1"
 				(path "/1846f3c6-ffaf-40d5-89d3-8a1147a24415"
 					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 140.97 161.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7300f60a-8ef2-46bf-a880-3eca0564e58b")
+		(property "Reference" "SW2"
+			(at 140.97 163.068 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 140.97 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_TS-1088-xR020"
+			(at 140.97 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 140.97 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XUNPU"
+			(at 140.97 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TS-1088-AR02016"
+			(at 140.97 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Y"
+			(at 140.97 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C720477"
+			(at 140.97 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7b872c78-44e4-4c20-b3ca-c26a232c34b4")
+		)
+		(pin "1"
+			(uuid "b8e64cc2-3122-4036-a03d-e2e8e9907dc9")
+		)
+		(instances
+			(project "s6tm-detect-cb-1"
+				(path "/1846f3c6-ffaf-40d5-89d3-8a1147a24415"
+					(reference "SW2")
 					(unit 1)
 				)
 			)
@@ -12404,6 +12972,130 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 140.97 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bc929045-2626-415c-b4ec-40016db6ec82")
+		(property "Reference" "SW1"
+			(at 140.97 156.718 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 140.97 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_TS-1088-xR020"
+			(at 140.97 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 140.97 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XUNPU"
+			(at 140.97 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TS-1088-AR02016"
+			(at 140.97 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Y"
+			(at 140.97 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C720477"
+			(at 140.97 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e7b184df-c929-430c-9788-35a608efe634")
+		)
+		(pin "1"
+			(uuid "b3cc5e02-e855-41b8-859d-3ff12ad419b2")
+		)
+		(instances
+			(project "s6tm-detect-cb-1"
+				(path "/1846f3c6-ffaf-40d5-89d3-8a1147a24415"
+					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 232.41 52.07 0)
 		(unit 1)
@@ -12775,6 +13467,84 @@
 			(project "s6tm-detect-cb-1"
 				(path "/1846f3c6-ffaf-40d5-89d3-8a1147a24415"
 					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 133.35 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c93d6c32-d6e9-4117-b677-5a7b5c0b964a")
+		(property "Reference" "#PWR035"
+			(at 133.35 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 133.35 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 133.35 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 133.35 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9677d6f7-23e0-4a7b-b6ff-0b98c2e72d23")
+		)
+		(instances
+			(project "s6tm-detect-cb-1"
+				(path "/1846f3c6-ffaf-40d5-89d3-8a1147a24415"
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
