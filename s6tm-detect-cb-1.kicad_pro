@@ -366,12 +366,54 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "JLCPCB Part #",
+          "name": "JLCPCB Part #",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer",
+          "name": "Manufacturer",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer Part Number",
+          "name": "Manufacturer Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Basic",
+          "name": "Basic",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -416,7 +458,7 @@
         "uuid": "1846f3c6-ffaf-40d5-89d3-8a1147a24415"
       }
     ],
-    "used_designators": "SW1-3,J1-4,J10,U1-7,TP4,JP1,R1,R3-25,R28-30,L1-5,D1-9,D11,C2,C4,C6-7,C9,C12-25,C62,AE1,Y1,#PWR3-7,#PWR11-17,#PWR19-70,#FLG1,#FLG4",
+    "used_designators": "SW1-3,J1-4,J10,U1-7,TP4,JP1,R1-25,R28-30,L1-5,D1-9,D11,C2,C4,C6-7,C9,C12-25,C62,AE1,Y1,#PWR3-7,#PWR11-17,#PWR19-70,#FLG1,#FLG4",
     "variants": []
   },
   "sheets": [
