@@ -723,7 +723,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../../Downloads/s6tm-detect-cb-1.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
