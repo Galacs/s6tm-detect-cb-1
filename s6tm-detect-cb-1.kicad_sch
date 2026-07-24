@@ -3862,7 +3862,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at -4.318 -7.366 0)
+				(at -4.318 -6.604 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3871,8 +3871,8 @@
 					)
 				)
 			)
-			(property "Value" ""
-				(at 0 0 0)
+			(property "Value" "NextPM"
+				(at 5.334 -6.604 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -14439,7 +14439,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical"
 			(at 204.47 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -25690,7 +25690,7 @@
 		(dnp no)
 		(uuid "d6a05edd-40d5-40e7-9030-bc551c3f6338")
 		(property "Reference" "U2"
-			(at 278.13 33.274 0)
+			(at 277.876 33.528 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25700,8 +25700,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 275.59 40.64 0)
+		(property "Value" "NextPM"
+			(at 268.478 47.244 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25710,7 +25710,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical"
 			(at 275.59 40.64 0)
 			(hide yes)
 			(show_name no)
