@@ -352,6 +352,27 @@
       "Net-(J2-DET)": [
         "SDIO"
       ],
+      "Net-(J4-DET)": [
+        "SDIO"
+      ],
+      "Net-(U3-GPIO33)": [
+        "SDIO"
+      ],
+      "Net-(U3-GPIO34)": [
+        "SDIO"
+      ],
+      "Net-(U3-GPIO35)": [
+        "SDIO"
+      ],
+      "Net-(U3-GPIO36)": [
+        "SDIO"
+      ],
+      "Net-(U3-GPIO37)": [
+        "SDIO"
+      ],
+      "Net-(U3-SPID{slash}GPIO32)": [
+        "SDIO"
+      ],
       "Net-(U6-GPIO33)": [
         "SDIO"
       ],
@@ -593,7 +614,7 @@
         "uuid": "1846f3c6-ffaf-40d5-89d3-8a1147a24415"
       }
     ],
-    "used_designators": "J1-5,J10,SW1-3,AE1,C2,C4,C6-7,C9,C12-25,C62,U1-7,D1-9,D11,H1-9,FID1-3,#FLG1-4,#PWR1,#PWR3-7,#PWR11-17,#PWR19-73,Y1,L1-5,R1-26,R28-30,JP1,TP4-6,TP11-15",
+    "used_designators": "J1-6,J10,SW1-3,AE1,C1-25,C62,U1-7,D1-9,D11,H1-9,FID1-3,#FLG1-4,#PWR1-73,Y1,L1-5,R1-26,R28-30,JP1,TP1-8,TP11-15",
     "variants": []
   },
   "sheets": [
