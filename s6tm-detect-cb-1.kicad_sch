@@ -25856,7 +25856,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_PH_S6B-PH-K_1x06_P2.00mm_Horizontal"
 			(at 275.59 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -26260,7 +26260,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_XH_S4B-XH-A-1_1x04_P2.50mm_Horizontal"
 			(at 68.58 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -26304,7 +26304,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C144395"
+		(property "JLCPCB Part #" "C163037"
 			(at 68.58 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -26326,7 +26326,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "B4B-XH-A(LF)(SN)"
+		(property "Manufacturer Part Number" "S4B-XH-A-1(LF)(SN)"
 			(at 68.58 133.35 0)
 			(hide yes)
 			(show_name no)
