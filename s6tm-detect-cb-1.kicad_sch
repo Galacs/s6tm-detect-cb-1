@@ -5276,7 +5276,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 33.02 -27.94 180)
+					(at 33.02 -20.32 180)
 					(length 2.54)
 					(name "GPIO10/ADC1_CH9"
 						(effects
@@ -5294,7 +5294,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 33.02 -7.62 180)
+					(at 33.02 -17.78 180)
 					(length 2.54)
 					(name "GPIO11/ADC2_CH0"
 						(effects
@@ -5312,7 +5312,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -33.02 2.54 0)
+					(at -33.02 22.86 0)
 					(length 2.54)
 					(name "GPIO12/ADC2_CH1"
 						(effects
@@ -5330,7 +5330,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -33.02 0 0)
+					(at 33.02 -27.94 180)
 					(length 2.54)
 					(name "GPIO13/ADC2_CH2"
 						(effects
@@ -5348,7 +5348,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -33.02 -2.54 0)
+					(at 33.02 -7.62 180)
 					(length 2.54)
 					(name "GPIO14/ADC2_CH3"
 						(effects
@@ -5384,7 +5384,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -33.02 22.86 0)
+					(at -33.02 2.54 0)
 					(length 2.54)
 					(name "GPIO15/ADC2_CH4/XTAL_32K_P"
 						(effects
@@ -5420,7 +5420,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 33.02 -17.78 180)
+					(at -33.02 -2.54 0)
 					(length 2.54)
 					(name "GPIO17/ADC2_CH6"
 						(effects
@@ -5438,7 +5438,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 33.02 -20.32 180)
+					(at -33.02 0 0)
 					(length 2.54)
 					(name "GPIO18/ADC2_CH7"
 						(effects
@@ -11606,7 +11606,7 @@
 		)
 		(uuid "2edec14d-9518-42fd-92da-0cd0ad9ec6da")
 	)
-	(label "GPIO18"
+	(label "GPIO13"
 		(at 185.42 114.3 180)
 		(effects
 			(font
@@ -11696,7 +11696,7 @@
 		)
 		(uuid "4f99a783-3c2e-4aa7-819a-ca66e7a8eca9")
 	)
-	(label "GPIO18"
+	(label "GPIO13"
 		(at 191.77 121.92 0)
 		(effects
 			(font
