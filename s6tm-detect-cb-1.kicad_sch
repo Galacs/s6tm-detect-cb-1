@@ -4972,7 +4972,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -33.02 -33.02 0)
+					(at -33.02 -30.48 0)
 					(length 2.54)
 					(name "SPICLK_N/GPIO48"
 						(effects
@@ -4990,7 +4990,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -33.02 -35.56 0)
+					(at -33.02 -27.94 0)
 					(length 2.54)
 					(name "SPICLK_P/GPIO47"
 						(effects
@@ -5654,7 +5654,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -33.02 -22.86 0)
+					(at -33.02 -25.4 0)
 					(length 2.54)
 					(name "GPIO33"
 						(effects
@@ -5672,7 +5672,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -33.02 -25.4 0)
+					(at -33.02 -22.86 0)
 					(length 2.54)
 					(name "GPIO34"
 						(effects
@@ -5690,7 +5690,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -33.02 -27.94 0)
+					(at -33.02 -35.56 0)
 					(length 2.54)
 					(name "GPIO35"
 						(effects
@@ -5708,7 +5708,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -33.02 -30.48 0)
+					(at -33.02 -33.02 0)
 					(length 2.54)
 					(name "GPIO36"
 						(effects
@@ -15796,7 +15796,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 54.61 125.73 0)
 			(hide yes)
 			(show_name no)
