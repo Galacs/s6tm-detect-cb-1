@@ -641,10 +641,16 @@
       "Net-(U3-GPIO36)": [
         "SDIO"
       ],
-      "Net-(U3-GPIO37)": [
+      "Net-(U3-SPICLK_N{slash}GPIO48)": [
+        "SDIO"
+      ],
+      "Net-(U3-SPICLK_P{slash}GPIO47)": [
         "SDIO"
       ],
       "Net-(U3-SPID{slash}GPIO32)": [
+        "SDIO"
+      ],
+      "Net-(U3-SPIQ{slash}GPIO31)": [
         "SDIO"
       ],
       "Net-(U6-GPIO33)": [
@@ -876,6 +882,14 @@
     "meta": {
       "version": 1
     },
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
+    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
@@ -888,7 +902,7 @@
         "uuid": "1846f3c6-ffaf-40d5-89d3-8a1147a24415"
       }
     ],
-    "used_designators": "J1-6,J8,J10,SW1-3,AE1,C1-25,C62,U1-7,D1-9,D11,H1-9,FID1-3,#FLG1-4,#PWR1-73,Y1,L1-5,R1-26,R28-30,JP1,TP1-8,TP11-15",
+    "used_designators": "JP1,TP1-8,TP11-15,J1-6,J8,J10,L1-5,SW1-3,AE1,C1-25,C62,D1-9,D11,U1-7,H1-9,#FLG1-4,FID1-3,Y1,#PWR1-73,R1-26,R28-30",
     "variants": []
   },
   "sheets": [
