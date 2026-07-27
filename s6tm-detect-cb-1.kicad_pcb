@@ -153,13 +153,13 @@
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
 		(tags "diode")
 		(property "Reference" "D6"
-			(at 0.14 -1.2 90)
+			(at 0 -1 90)
 			(layer "F.SilkS")
 			(uuid "90ad29cd-8ba6-4869-9ac0-a72ab0076918")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -379,8 +379,8 @@
 			(uuid "c53953b7-a506-4ec9-a22a-e1268918b040")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -426,11 +426,12 @@
 		(property "Reference" "L5"
 			(at 0 -1.17 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "3c51534c-7cb6-474a-9b75-1aeafba13cdb")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -571,8 +572,8 @@
 			(uuid "a5249f60-ea27-4060-9442-ffd74db26711")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -616,13 +617,13 @@
 		(descr "LGA-8")
 		(tags "lga land grid array")
 		(property "Reference" "U1"
-			(at 0 -3.65 0)
+			(at 0.25 -3.25 0)
 			(layer "F.SilkS")
 			(uuid "40f954cd-9108-4ae2-b355-8cdeb4caae30")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -905,8 +906,8 @@
 			(uuid "d410633e-f29e-44a4-9388-5a2c5fa5b2d6")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.075)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -1004,11 +1005,12 @@
 		(property "Reference" "TP1"
 			(at 0 -1.448 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "e2f55bfa-6532-400b-ba99-5c2bc76bf5c3")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -1089,8 +1091,8 @@
 			(uuid "ea2b6fd3-ff24-4615-806b-6838de42547d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -1112,13 +1114,13 @@
 		(descr "JST PH series connector, S6B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf)")
 		(tags "connector JST PH horizontal")
 		(property "Reference" "U7"
-			(at 5 -2.55 180)
+			(at -3 1.75 180)
 			(layer "F.SilkS")
 			(uuid "c3eb86ac-87fc-4c3f-99ac-6c1a909daa8c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -1497,8 +1499,8 @@
 			(uuid "db92385c-35dd-4826-8300-02a7d00a73bc")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -1589,13 +1591,13 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R26"
-			(at 0 -1.43 90)
+			(at -2 0 180)
 			(layer "F.SilkS")
 			(uuid "def77f52-e8c2-4edd-8710-e161a722028e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -1756,8 +1758,8 @@
 			(uuid "0767266b-dd8f-405c-a472-98bb5adc609f")
 			(effects
 				(font
-					(size 0.4 0.4)
-					(thickness 0.06)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -1799,13 +1801,13 @@
 		(descr "Hirose FH12, FFC/FPC connector, FH12-12S-0.5SH, 12 Pins per row (https://www.hirose.com/product/en/products/FH12/FH12-24S-0.5SH(55)/)")
 		(tags "connector Hirose FH12 horizontal")
 		(property "Reference" "U4"
-			(at 0 -3.7 90)
+			(at -5.5 3.75 180)
 			(layer "F.SilkS")
 			(uuid "95083ab1-9b98-419a-a304-23f457307275")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -2174,8 +2176,8 @@
 			(uuid "204041f6-92e3-40b7-bc27-733ddce98a16")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -2325,13 +2327,13 @@
 		(descr "Inductor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "inductor")
 		(property "Reference" "L3"
-			(at 0 -1.17 90)
+			(at -0.668514 1.245384 180)
 			(layer "F.SilkS")
 			(uuid "642b88d2-fc97-40b7-acd1-afc66e5fabf8")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -2472,8 +2474,8 @@
 			(uuid "cb6af219-f4b7-403c-b432-8b0d07a7c6ca")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -2517,13 +2519,13 @@
 		(descr "Through hole angled pin header, 2x04, 2.54mm pitch, 6mm pin length, double rows")
 		(tags "Through hole angled pin header THT 2x04 2.54mm double row")
 		(property "Reference" "J6"
-			(at 5.655 -2.27 90)
+			(at 5.16 -2.44 180)
 			(layer "F.SilkS")
 			(uuid "c1a60969-ff6c-46b1-9792-519f325b9483")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -3213,8 +3215,8 @@
 			(uuid "dc0b4c4a-1a8d-4cd0-8681-289504cf9b88")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -3326,13 +3328,13 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C4"
-			(at 0 -1.16 90)
+			(at 1.57046 0.020082 90)
 			(layer "F.SilkS")
 			(uuid "e56c0638-a03d-4193-9903-9e6b57c0a656")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -3493,8 +3495,8 @@
 			(uuid "b16dad3e-a86b-4bb7-871b-250e3103bcd1")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -3541,8 +3543,8 @@
 			(uuid "d4cc8000-3701-4788-883b-be6db5719b94")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -3703,8 +3705,8 @@
 			(uuid "c8add9f0-09f9-4fae-aa70-48bed4eaf322")
 			(effects
 				(font
-					(size 0.26 0.26)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -3746,13 +3748,13 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R12"
-			(at 0 -1.17 90)
+			(at 2 0.05 90)
 			(layer "F.SilkS")
 			(uuid "7b677a13-7cf9-4481-bc6f-7f20af949d59")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -3913,8 +3915,8 @@
 			(uuid "bc33994b-337f-4635-9edd-4b5e0b385d2b")
 			(effects
 				(font
-					(size 0.26 0.26)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -3961,8 +3963,8 @@
 			(uuid "b96d1691-9cfb-4d84-9e5d-fb02fd6173aa")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -4366,8 +4368,8 @@
 			(uuid "6a9177a0-f6c1-4c19-9a32-09c6bfec2b98")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -4441,8 +4443,8 @@
 			(uuid "ffdfe430-0bf5-41ec-8e13-cbdf680d9ccf")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -4603,8 +4605,8 @@
 			(uuid "534cd388-80c4-48f3-9587-49a7dbffc9c4")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -4646,13 +4648,13 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R16"
-			(at 0 -1.17 90)
+			(at 2 0.05 90)
 			(layer "F.SilkS")
 			(uuid "130ffb31-a833-478c-86c2-9ef48a9a4189")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -4813,8 +4815,8 @@
 			(uuid "1a1fa9ba-7f5d-4233-8492-7ae84d3f8cdd")
 			(effects
 				(font
-					(size 0.26 0.26)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -4856,13 +4858,13 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C19"
-			(at 0 -1.16 90)
+			(at -2 0.175 90)
 			(layer "F.SilkS")
 			(uuid "71fc1d82-ea66-436b-b08d-6a6f72c93f89")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -5023,8 +5025,8 @@
 			(uuid "c203d61b-9bdb-4543-be73-99021d7af8d6")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -5066,13 +5068,13 @@
 		(descr "SMD Tactile Switch, 3.9x3x2 mm, https://lcsc.com/datasheet/lcsc_datasheet_2504101957_XUNPU-TS-1088-AR02016_C720477.pdf")
 		(tags "Tactile Switch")
 		(property "Reference" "SW1"
-			(at 0 -2.65 0)
+			(at 0 2.75 0)
 			(layer "F.SilkS")
 			(uuid "50324b51-f7ce-4bc9-9242-03cd742b1293")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -5333,8 +5335,8 @@
 			(uuid "f39a4111-c062-47b7-a022-b2835ab3db73")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -5378,13 +5380,13 @@
 		(descr "Inductor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "inductor")
 		(property "Reference" "L4"
-			(at 0 -1.17 90)
+			(at 1.541226 -0.097491 90)
 			(layer "F.SilkS")
 			(uuid "845a340c-8f4a-4d47-8b1f-b5283fc5c0b6")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -5525,8 +5527,8 @@
 			(uuid "cde7a6cd-2f16-4e7a-a970-3437913787e3")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -5575,8 +5577,8 @@
 			(uuid "6a237e24-bd31-401c-851e-450bf78822a4")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -5899,8 +5901,8 @@
 			(uuid "d92dd2dd-126c-4eda-8f08-b5e937f36415")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -6004,13 +6006,13 @@
 		(descr "Diode SMA (DO-214AC)")
 		(tags "Diode SMA (DO-214AC)")
 		(property "Reference" "D5"
-			(at 0 -2.5 0)
+			(at 2.56 2.5 0)
 			(layer "F.SilkS")
 			(uuid "df511830-3c98-4e69-800d-282f0a39c5f0")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -6291,8 +6293,8 @@
 			(uuid "f8163d33-f0a8-4407-a1a6-f95aa3604ef7")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -6336,13 +6338,13 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R9"
-			(at 0 -1.17 90)
+			(at 1.614874 0.054832 90)
 			(layer "F.SilkS")
 			(uuid "ef227441-e75f-468e-9282-213ddb405bd9")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -6503,8 +6505,8 @@
 			(uuid "947e6cd9-f0a6-4fa0-9d21-954deea3c13f")
 			(effects
 				(font
-					(size 0.26 0.26)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -6546,13 +6548,13 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R18"
-			(at 0 -1.17 90)
+			(at 2 0.05 90)
 			(layer "F.SilkS")
 			(uuid "0478d75e-debc-45c4-bdc9-d8731212f16e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -6713,8 +6715,8 @@
 			(uuid "d679e317-6904-466a-979f-1151bd3eb59e")
 			(effects
 				(font
-					(size 0.26 0.26)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -6759,11 +6761,12 @@
 		(property "Reference" "H8"
 			(at 0 -3.65 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "b77710fe-289e-4331-879f-cbd531e1fe63")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -6852,8 +6855,8 @@
 			(uuid "da95c012-8789-4779-8b45-2d8cbf602b9c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -6974,13 +6977,13 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R2"
-			(at 0 -1.17 90)
+			(at -1.75 0 90)
 			(layer "F.SilkS")
 			(uuid "6bdb2c77-82d5-49fd-851b-a68a4dfc8720")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -7141,8 +7144,8 @@
 			(uuid "637f1cae-3bcf-4086-97be-af955f11802b")
 			(effects
 				(font
-					(size 0.26 0.26)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -7184,13 +7187,13 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R10"
-			(at 0 -1.17 90)
+			(at -1.99 -0.05 90)
 			(layer "F.SilkS")
 			(uuid "e2c32ba8-80f2-4f79-88c6-fcb37590bd1a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -7351,8 +7354,8 @@
 			(uuid "3290d6cf-cab7-4562-89fb-e14da51fb076")
 			(effects
 				(font
-					(size 0.26 0.26)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -7394,13 +7397,13 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C3"
-			(at 0 -1.16 90)
+			(at 0 -1.25 180)
 			(layer "F.SilkS")
 			(uuid "3ce64502-7312-4357-a21a-ad180e2f60a3")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -7561,8 +7564,8 @@
 			(uuid "4d4dd643-85c1-4a92-a566-f66d1df2619c")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -7604,13 +7607,13 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C5"
-			(at 0 -1.16 0)
+			(at 0.75 1 180)
 			(layer "F.SilkS")
 			(uuid "b93e8613-b815-42a9-95f1-3de7c34ccdd5")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -7771,8 +7774,8 @@
 			(uuid "c32fac43-6db8-4a60-b55d-5a013d01fe96")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -7814,13 +7817,13 @@
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
 		(tags "diode")
 		(property "Reference" "D7"
-			(at 0.14 -1.2 90)
+			(at 1.5 0 180)
 			(layer "F.SilkS")
 			(uuid "175bda4d-ee63-419d-bceb-b4d702297311")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -8040,8 +8043,8 @@
 			(uuid "fcf9ad67-95cb-4455-b9fc-b2eb2c848562")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -8085,13 +8088,13 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R11"
-			(at 0 -1.17 90)
+			(at 2 0.05 90)
 			(layer "F.SilkS")
 			(uuid "5d30fdd0-c52d-4c49-9124-35d2429fa920")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -8252,8 +8255,8 @@
 			(uuid "7afb0cad-bcfe-45f8-94b4-ca08e805b694")
 			(effects
 				(font
-					(size 0.26 0.26)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -8295,13 +8298,13 @@
 		(descr "SMD pad as test Point, diameter 2.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP8"
-			(at 0 -1.998 0)
+			(at 0 1.75 0)
 			(layer "F.SilkS")
 			(uuid "3d5aa338-01b1-4f14-ac31-c0a6b3bbd857")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -8382,8 +8385,8 @@
 			(uuid "4417fa46-0db0-4606-a8cb-97ee9ef1b1e4")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -8405,13 +8408,13 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C16"
-			(at 0 -1.16 90)
+			(at 1.352404 -0.018263 180)
 			(layer "F.SilkS")
 			(uuid "7e67593e-b0db-4d85-b69e-7d53c4327af4")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -8572,8 +8575,8 @@
 			(uuid "ee20e50e-63d8-4375-8dc2-d1b308e93832")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -8615,13 +8618,13 @@
 		(descr "SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, open")
 		(tags "solder jumper open")
 		(property "Reference" "JP1"
-			(at 0 -1.8 90)
+			(at -1.75 -1.8 180)
 			(layer "F.SilkS")
 			(uuid "2a39a81e-da81-41b8-bf65-0c9db6e7118b")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -8891,13 +8894,13 @@
 		(descr "SMD Tactile Switch, 3.9x3x2 mm, https://lcsc.com/datasheet/lcsc_datasheet_2504101957_XUNPU-TS-1088-AR02016_C720477.pdf")
 		(tags "Tactile Switch")
 		(property "Reference" "SW3"
-			(at 0 -2.65 90)
+			(at -3.5 0 180)
 			(layer "F.SilkS")
 			(uuid "3524a755-5498-4e6a-a7e3-0f694de62bd4")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -9158,8 +9161,8 @@
 			(uuid "57154564-2078-4409-9e28-75268ce1bc6a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -9208,8 +9211,8 @@
 			(uuid "7556feda-2ebc-4972-b4b3-f5e0cbd0ea1b")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -9503,8 +9506,8 @@
 			(uuid "615023da-ff53-4894-9b9c-a24840f866f1")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -9573,8 +9576,8 @@
 			(uuid "e256891f-b9bf-46d3-9713-e15a2799163d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -9735,8 +9738,8 @@
 			(uuid "f28f91b9-4cbc-4848-b6ea-7b2de3200abc")
 			(effects
 				(font
-					(size 0.26 0.26)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -9778,13 +9781,13 @@
 		(descr "SMD pad as test Point, diameter 2.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP6"
-			(at 0 -1.998 0)
+			(at 2.5 0 0)
 			(layer "F.SilkS")
 			(uuid "d37e5232-25f2-4e32-93b1-b562b3cc33be")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -9865,8 +9868,8 @@
 			(uuid "4a10fc3f-69e8-49f4-8b6c-44a06c76e7dc")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -9893,8 +9896,8 @@
 			(uuid "daebf25a-3c1d-4aea-8816-d802a1642eb7")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -10055,8 +10058,8 @@
 			(uuid "99b83d6d-2e51-46ef-b51f-648e3d3b06a5")
 			(effects
 				(font
-					(size 0.26 0.26)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -10098,13 +10101,13 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R13"
-			(at 0 -1.17 90)
+			(at 2 0.05 90)
 			(layer "F.SilkS")
 			(uuid "9c20f068-d93b-4ab1-be1e-ca8d7266bd26")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -10265,8 +10268,8 @@
 			(uuid "02440a25-251a-4272-b52e-2c3a77e4c090")
 			(effects
 				(font
-					(size 0.26 0.26)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -10310,11 +10313,12 @@
 		(property "Reference" "FID3"
 			(at 0 -1.95 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "a34b96d4-e7ac-40fe-a76e-d6f4bff59010")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -10403,8 +10407,8 @@
 			(uuid "60e8bc46-c12b-4221-9226-bb5c05e259af")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -10425,13 +10429,13 @@
 		(descr "Plastic Small Outline No-Lead http://www.ti.com/lit/ml/mpds176e/mpds176e.pdf")
 		(tags "Plastic Small Outline No-Lead")
 		(property "Reference" "U6"
-			(at 0 -2.67 90)
+			(at -2.5 0.05 0)
 			(layer "F.SilkS")
 			(uuid "8adcc684-7eb8-4acf-a53a-224597c0836a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -10664,7 +10668,7 @@
 			(uuid "faad90b5-a0f7-4e58-96af-aadecaddaf65")
 			(effects
 				(font
-					(size 0.5 0.5)
+					(size 0.75 0.75)
 					(thickness 0.1)
 				)
 			)
@@ -10799,13 +10803,13 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C1"
-			(at 0 -1.16 90)
+			(at 0 -1.025 90)
 			(layer "F.SilkS")
 			(uuid "d6b27373-dd66-41b3-bac2-957c6d941aef")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -10966,8 +10970,8 @@
 			(uuid "10a6f3df-556e-4441-bbc8-1688aa15cee2")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -11009,13 +11013,13 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R8"
-			(at 0 -1.17 90)
+			(at 1.61676 0.088315 90)
 			(layer "F.SilkS")
 			(uuid "52d139ef-c440-43c4-abac-42ee4129a4f3")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -11176,8 +11180,8 @@
 			(uuid "c357e806-478a-4614-a9a5-a543311ac585")
 			(effects
 				(font
-					(size 0.26 0.26)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -11224,8 +11228,8 @@
 			(uuid "d702005c-6e09-4fe7-a723-f23f7cd3caaf")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -11314,8 +11318,8 @@
 			(uuid "45cd8e9a-72cd-4e01-a3ed-4a0fd9693451")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -11336,13 +11340,13 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C2"
-			(at 0 -1.16 90)
+			(at -1.5 0 180)
 			(layer "F.SilkS")
 			(uuid "15bfd27a-b125-478f-a2de-165a4eca393e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -11503,8 +11507,8 @@
 			(uuid "e67248bf-9198-456c-9e33-ef610d675eab")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -11546,13 +11550,13 @@
 		(descr "USB Type-C receptacle for USB 2.0 and PD, http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf")
 		(tags "usb usb-c 2.0 pd")
 		(property "Reference" "J1"
-			(at 0 -5.645 90)
+			(at -5.5 -0.5 180)
 			(layer "F.SilkS")
 			(uuid "c4187479-50d7-4a8c-b983-13c80fdac07f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -11795,8 +11799,8 @@
 			(uuid "ddc45872-cd6c-492c-b79b-e73ff94e39d3")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -12036,13 +12040,13 @@
 		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "LED")
 		(property "Reference" "D1"
-			(at 0 -1.65 0)
+			(at 0 -1.5 0)
 			(layer "F.SilkS")
 			(uuid "1649fabd-7cfa-442f-ae0a-0742f5a9fdc9")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -12265,8 +12269,8 @@
 			(uuid "983cc9e5-47d6-4c67-837b-847b831f2aca")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -12310,13 +12314,13 @@
 		(descr "DFN, 6 Pin LDL212 st ldo")
 		(tags "DFN NoLead st")
 		(property "Reference" "U5"
-			(at 0 -1.95 0)
+			(at 0 -1.75 0)
 			(layer "F.SilkS")
 			(uuid "90295929-e985-4254-ab77-54d11d1d9e50")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -12619,8 +12623,8 @@
 			(uuid "713d900c-7e57-4a8f-a94e-de09eac33b66")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -12723,13 +12727,13 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R1"
-			(at 0 -1.17 90)
+			(at -1.369779 0.365797 0)
 			(layer "F.SilkS")
 			(uuid "5e957b4c-9b77-42f2-9f80-ef4ff0617230")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -12890,8 +12894,8 @@
 			(uuid "3d251bb7-9501-4300-9042-2c65fb5ba736")
 			(effects
 				(font
-					(size 0.26 0.26)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -12938,8 +12942,8 @@
 			(uuid "6712c6e8-f4ef-4d37-be8c-e6534c69fad5")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -13100,8 +13104,8 @@
 			(uuid "e95a4877-b597-4428-819d-1203aa5af6ec")
 			(effects
 				(font
-					(size 0.26 0.26)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -13148,8 +13152,8 @@
 			(uuid "255e650d-4f15-4c48-ae32-c53bbe0b9982")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -13310,8 +13314,8 @@
 			(uuid "bb072cea-71c8-466a-a212-2ac1f57f448b")
 			(effects
 				(font
-					(size 0.26 0.26)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -13356,11 +13360,12 @@
 		(property "Reference" "H7"
 			(at 0 -4.15 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "5e18ae98-efbc-4955-a2e1-209ac6a3a19c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -13449,8 +13454,8 @@
 			(uuid "69cbad0b-2402-41d3-9a2f-1d1bbf5a0b38")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -13573,11 +13578,12 @@
 		(property "Reference" "FID1"
 			(at 0 -1.95 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "18887461-82a7-4f27-ac20-ff0a6906f4ee")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -13666,8 +13672,8 @@
 			(uuid "7e42a93d-9807-4baa-8ae3-8ff57ee978ef")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -13688,13 +13694,13 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C17"
-			(at 0 -1.16 0)
+			(at -0.05 1 0)
 			(layer "F.SilkS")
 			(uuid "bc71ae8e-465a-4500-83a7-6a02e2141829")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -13855,8 +13861,8 @@
 			(uuid "6b5d9063-f91c-4921-a97d-22d48958ce5f")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -13898,13 +13904,13 @@
 		(descr "SMD pad as test Point, diameter 2.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP7"
-			(at 0 -1.998 0)
+			(at 0 1.75 0)
 			(layer "F.SilkS")
 			(uuid "9678e37d-0132-476f-86f8-3b97ad7cfbcf")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -13985,8 +13991,8 @@
 			(uuid "4acce3d6-7d26-4600-acc7-e5239f0ce835")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -14008,13 +14014,13 @@
 		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "LED")
 		(property "Reference" "D2"
-			(at 0 -1.65 0)
+			(at 2.25 0 90)
 			(layer "F.SilkS")
 			(uuid "53087189-9b47-4129-b858-289aa8313ad1")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -14237,8 +14243,8 @@
 			(uuid "7a5c8ac1-aaff-47a3-9168-f3b9970afc9e")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -14284,11 +14290,12 @@
 		(property "Reference" "TP2"
 			(at 0 -1.448 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "111f7897-29f5-4f4c-adb1-2ca64c8c84e6")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -14369,8 +14376,8 @@
 			(uuid "847dbdce-4182-4528-8ab9-9cf4f6939944")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -14392,13 +14399,13 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R21"
-			(at 0 -1.17 90)
+			(at 2 0.06066 90)
 			(layer "F.SilkS")
 			(uuid "bdc34662-8bfb-45f6-a964-568fc6effdc4")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -14561,8 +14568,8 @@
 			(uuid "d0554af8-6465-4c63-a31b-f4be0920828f")
 			(effects
 				(font
-					(size 0.26 0.26)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -14604,13 +14611,13 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C14"
-			(at 0 -1.16 90)
+			(at -2 0 90)
 			(layer "F.SilkS")
 			(uuid "3b169bdb-7791-4d69-b787-fe39ad066334")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -14771,8 +14778,8 @@
 			(uuid "7a867ad8-64b3-41c2-ae04-8f9f9f2b73f2")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -14819,8 +14826,8 @@
 			(uuid "d20ea290-0d51-4f50-b9a8-6ccbb5ad80a7")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -14981,8 +14988,8 @@
 			(uuid "33751f87-2813-4e0e-940e-aa302d0a8740")
 			(effects
 				(font
-					(size 0.26 0.26)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -15024,13 +15031,13 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C10"
-			(at 0 -1.16 90)
+			(at 1.291028 0.256822 180)
 			(layer "F.SilkS")
 			(uuid "3624db71-5105-4b10-ba17-645e2753425e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -15191,8 +15198,8 @@
 			(uuid "62a55659-f95b-447a-a7e0-3f6dc7284c65")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -15234,13 +15241,13 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C8"
-			(at 0 -1.16 90)
+			(at 1.541226 -0.087491 90)
 			(layer "F.SilkS")
 			(uuid "c0134f68-2507-4fef-be1b-6a667b708cb5")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -15401,8 +15408,8 @@
 			(uuid "d43b00d7-fe0d-4342-9843-e61c0452f772")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -15444,13 +15451,13 @@
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
 		(tags "diode")
 		(property "Reference" "D4"
-			(at 0.14 -1.2 0)
+			(at -2 0 0)
 			(layer "F.SilkS")
 			(uuid "61adfa2f-5900-4fb4-9b6b-010695c71e3b")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -15670,8 +15677,8 @@
 			(uuid "74bc1ebe-e017-460f-a1e5-3b2ed86d41da")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -15715,13 +15722,13 @@
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
 		(tags "diode")
 		(property "Reference" "D3"
-			(at 0.14 -1.2 90)
+			(at 0 1 90)
 			(layer "F.SilkS")
 			(uuid "5721a048-8f5d-48de-a3e8-f981e8b5b852")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -15941,8 +15948,8 @@
 			(uuid "62469dab-f769-4d17-bf14-7ef5aa5fa83a")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -15986,13 +15993,13 @@
 		(descr "QFN, 56 Pin (https://www.espressif.com/sites/default/files/documentation/esp32-s2_datasheet_en.pdf#page=41)")
 		(tags "QFN NoLead")
 		(property "Reference" "U3"
-			(at 0 -4.8 180)
+			(at 4.25 -4.25 180)
 			(layer "F.SilkS")
 			(uuid "eeba617e-f9d7-4686-9c7d-d7a6d6f3838f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -16419,8 +16426,8 @@
 			(uuid "b5164db8-328a-4f60-bc74-856a9f419ef5")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -17206,13 +17213,13 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R14"
-			(at 0 -1.17 90)
+			(at 2 0.05 90)
 			(layer "F.SilkS")
 			(uuid "5fb3c94e-3675-4c4a-a343-779c34dc7838")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -17373,8 +17380,8 @@
 			(uuid "cd404c6d-0947-45a7-9b69-6a8d1e8b3369")
 			(effects
 				(font
-					(size 0.26 0.26)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -17416,13 +17423,13 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C7"
-			(at 0 -1.16 90)
+			(at 1.541226 -0.087491 90)
 			(layer "F.SilkS")
 			(uuid "bdf415f3-213b-4830-b8d1-eaf3cb76e366")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -17583,8 +17590,8 @@
 			(uuid "1825b3dd-c2a2-4b2a-a1d7-2bae27115993")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -17629,11 +17636,12 @@
 		(property "Reference" "H5"
 			(at 0 -4.15 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "6cc94c8a-bee3-4c27-baa6-e811dee1cfc7")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -17722,8 +17730,8 @@
 			(uuid "9de64019-e72a-4e45-982e-3afc0e5c94c7")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -17844,13 +17852,13 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C6"
-			(at 0 -1.16 0)
+			(at 0 1 0)
 			(layer "F.SilkS")
 			(uuid "b9e36200-9ba1-40c9-9ca9-bf06268f75f1")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -18011,8 +18019,8 @@
 			(uuid "b8e245f9-c425-43de-8801-4d7a166f9de7")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -18054,13 +18062,13 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R19"
-			(at 0 -1.17 90)
+			(at -2 -0.05 90)
 			(layer "F.SilkS")
 			(uuid "03a6b854-c284-4328-863f-951d6b56d005")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -18221,8 +18229,8 @@
 			(uuid "e8510087-847c-4a6a-8d6c-f0248515cdb9")
 			(effects
 				(font
-					(size 0.26 0.26)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -18264,13 +18272,13 @@
 		(descr "Through hole straight pin header, 1x04, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x04 2.54mm single row")
 		(property "Reference" "J5"
-			(at 0 -2.38 90)
+			(at 1 -2.38 180)
 			(layer "F.SilkS")
 			(uuid "ab89b037-c5c5-4bd5-8c85-050897ebbe15")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -18458,8 +18466,8 @@
 			(uuid "99dc0cd8-d0a2-47a2-b0b7-6295860baeb7")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -18527,13 +18535,13 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C18"
-			(at 0 -1.16 0)
+			(at 0 -1 0)
 			(layer "F.SilkS")
 			(uuid "e993d041-f65f-473f-8509-efbd54182f46")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -18694,8 +18702,8 @@
 			(uuid "cf2dfac0-927e-4f3c-b313-79852cd15fd4")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -18742,8 +18750,8 @@
 			(uuid "39472ca7-d25c-469d-9715-f7303ecf20e9")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -18884,8 +18892,8 @@
 			(uuid "2d4b771d-dc89-4ca0-ba8c-92e6bdd14f83")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -18935,8 +18943,8 @@
 			(uuid "201bd193-7ebd-40a9-8c2f-ca38964094ef")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -19006,8 +19014,8 @@
 			(uuid "dc2e4d4b-ad4f-4326-8ccb-01c9af1aaf01")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -19063,13 +19071,13 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C11"
-			(at 0 -1.16 90)
+			(at 2 0 90)
 			(layer "F.SilkS")
 			(uuid "c6e9bdb9-71f2-49f4-ac19-411865e908cc")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -19230,8 +19238,8 @@
 			(uuid "26f4cf16-c740-44ce-b6b3-e24ada24c5af")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -19273,13 +19281,13 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C20"
-			(at 0 -1.16 0)
+			(at -2 0 0)
 			(layer "F.SilkS")
 			(uuid "5de2d687-5cb4-4b55-9602-1b196eeb1463")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -19440,8 +19448,8 @@
 			(uuid "e77e7a74-0c40-4056-8070-eb6c22f22b2e")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -19483,13 +19491,13 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C15"
-			(at 0 -1.16 90)
+			(at 0 -1.5 180)
 			(layer "F.SilkS")
 			(uuid "d8e1ff0f-0621-422f-8f7f-aac474ccb064")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -19650,8 +19658,8 @@
 			(uuid "be261f71-b3ec-4b43-a2e8-1528527d869b")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -19693,13 +19701,13 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R17"
-			(at 0 -1.17 90)
+			(at 2 0.05 90)
 			(layer "F.SilkS")
 			(uuid "794c56e1-f42f-4fe3-8420-06f6321a375f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -19860,8 +19868,8 @@
 			(uuid "91d02b42-f5f8-4f0d-a144-9d158b3b8d94")
 			(effects
 				(font
-					(size 0.26 0.26)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -19905,11 +19913,12 @@
 		(property "Reference" "TP5"
 			(at 0 -1.448 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "2de119bc-df4d-4a6c-b514-61a86c101851")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -19990,8 +19999,8 @@
 			(uuid "0a464886-1a41-401e-b62d-56dc57bf0e63")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -20013,13 +20022,13 @@
 		(descr "http://katalog.we-online.de/em/datasheet/693072010801.pdf")
 		(tags "Micro SD Wuerth Wurth Würth")
 		(property "Reference" "J4"
-			(at 9.2 3.4 90)
+			(at -8.7 4.1 180)
 			(layer "F.SilkS")
 			(uuid "97c40783-b6c9-4961-9221-4a7ccace3dd0")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -20432,8 +20441,8 @@
 			(uuid "9b51b2fc-7bcf-45dd-b211-1ded6b3738a9")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -20589,13 +20598,13 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R20"
-			(at 0 -1.17 90)
+			(at 0 1 90)
 			(layer "F.SilkS")
 			(uuid "6b2e2053-f269-43c7-b2fe-c6a0f4712b84")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -20756,8 +20765,8 @@
 			(uuid "df38ffba-061d-4cfa-85ca-aba33846a6d5")
 			(effects
 				(font
-					(size 0.26 0.26)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -20801,11 +20810,12 @@
 		(property "Reference" "TP3"
 			(at 0 -1.448 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "dfbba240-9601-4e9a-9d98-6da6c4364d09")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -20886,8 +20896,8 @@
 			(uuid "01089749-0f10-42c2-aec7-348ed45c1282")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -20909,13 +20919,13 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C12"
-			(at 0 -1.16 0)
+			(at 0 -1 0)
 			(layer "F.SilkS")
 			(uuid "2658732a-e67c-48f3-9ff5-a88060c09122")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -21076,8 +21086,8 @@
 			(uuid "8a66c305-2b0a-452a-9c01-32e9aab7dec0")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -21119,13 +21129,13 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R15"
-			(at 0 -1.17 90)
+			(at 2 0.05 90)
 			(layer "F.SilkS")
 			(uuid "d14aac7b-8094-4f68-963b-88b9dba75b67")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -21286,8 +21296,8 @@
 			(uuid "55148ae5-aa68-46ff-b85a-939769235861")
 			(effects
 				(font
-					(size 0.26 0.26)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -21331,11 +21341,12 @@
 		(property "Reference" "TP4"
 			(at 0 -1.448 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "5b854ab6-3a1e-4fb2-8931-dedf323086d6")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -21416,8 +21427,8 @@
 			(uuid "d4892d4b-c141-463d-8a47-e758996244ac")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -21439,13 +21450,13 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R22"
-			(at 0 -1.17 90)
+			(at 2 0 90)
 			(layer "F.SilkS")
 			(uuid "e08b138a-0668-4ba0-ac11-30b857dd2323")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -21608,8 +21619,8 @@
 			(uuid "5be1a469-620d-493c-982c-abf8ba45e83f")
 			(effects
 				(font
-					(size 0.26 0.26)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -21656,8 +21667,8 @@
 			(uuid "c26c2b1f-2a71-4e7b-a5c9-19cee2b38647")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -21746,8 +21757,8 @@
 			(uuid "af449f86-50f2-45e0-b73e-c13b70c9bcad")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -21797,8 +21808,8 @@
 			(uuid "45a10b91-c5c8-460d-bd4c-76ea81bd872c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -21868,8 +21879,8 @@
 			(uuid "0a329b3a-304d-4a7b-bee9-5c801ffa5b58")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -21926,13 +21937,13 @@
 		(descr "SMD Tactile Switch, 3.9x3x2 mm, https://lcsc.com/datasheet/lcsc_datasheet_2504101957_XUNPU-TS-1088-AR02016_C720477.pdf")
 		(tags "Tactile Switch")
 		(property "Reference" "SW2"
-			(at 0 -2.65 90)
+			(at -3.5 0 180)
 			(layer "F.SilkS")
 			(uuid "178a743b-6299-4774-a485-26da086af1c7")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -22193,8 +22204,8 @@
 			(uuid "7de675a0-fdf7-43e0-ba80-2aaa57cbd6b0")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -22243,8 +22254,8 @@
 			(uuid "ba1850bc-4241-4715-8422-ebc4685cec26")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -22474,8 +22485,8 @@
 			(uuid "7b57fb87-73b0-40b6-adfa-060e8ee901fd")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.12)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -22516,13 +22527,14 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C13"
-			(at 0 -1.16 90)
+			(at 0 -0.75 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "b4e11c64-8977-4578-8847-42248e35c018")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -22683,8 +22695,8 @@
 			(uuid "f3c72b26-8755-498a-baca-b857341984c9")
 			(effects
 				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -22732,8 +22744,8 @@
 			(uuid "a0d4ed96-07f3-4c1a-99d9-8074302b1ee6")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -22803,8 +22815,8 @@
 			(uuid "6c049bb3-0dc8-40be-84b6-464a5b664a5d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -22859,13 +22871,13 @@
 		(at 194.75 125.75 180)
 		(descr "SMD2016/4, Crystal, 2.0x1.6mm package, SMD, http://www.q-crystal.com/upload/5/2015552223166229.pdf")
 		(property "Reference" "Y1"
-			(at 0 -2 0)
+			(at 0 -1.75 0)
 			(layer "F.SilkS")
 			(uuid "50072ed2-fdcf-4aa5-8b26-cdcb60d0a31d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -23027,8 +23039,8 @@
 			(uuid "37e96997-4dba-41f8-a915-5868fe3befea")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -23092,13 +23104,13 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R7"
-			(at 0 -1.17 0)
+			(at 0 0.99 0)
 			(layer "F.SilkS")
 			(uuid "d0578340-8f93-4f68-b3f1-312723e83117")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -23259,8 +23271,8 @@
 			(uuid "bf0a4cc1-e10b-4b67-ae95-b9e7aa9af452")
 			(effects
 				(font
-					(size 0.26 0.26)
-					(thickness 0.04)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -23307,8 +23319,8 @@
 			(uuid "b612255d-f366-415f-84b6-4dc4d986ed96")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -23469,8 +23481,8 @@
 			(uuid "1e0b91ed-2d5d-4edb-81de-58a49a98f591")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.12)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -23515,11 +23527,12 @@
 		(property "Reference" "H6"
 			(at 0 -3.65 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "ef75ee84-0640-4844-a3f4-70e7be6bff21")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -23608,8 +23621,8 @@
 			(uuid "7e9bb6fb-d294-4874-99eb-a1df0a820ae1")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.75 0.75)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -32959,13 +32972,12 @@
 				(xy 199.664293 124.355707) (xy 199.491337 124.20584) (xy 199.491332 124.205836) (xy 199.49133 124.205835)
 				(xy 199.298819 124.082116) (xy 199.298811 124.082112) (xy 199.090644 123.987045) (xy 199.077447 123.98317)
 				(xy 198.871057 123.922569) (xy 198.871053 123.922568) (xy 198.871052 123.922568) (xy 198.644537 123.89)
-				(xy 198.644533 123.89) (xy 198.580135 123.89) (xy 198.552521 123.89) (xy 198.500195 123.868326)
-				(xy 198.478521 123.816) (xy 198.486039 123.783501) (xy 198.510645 123.73317) (xy 198.5205 123.665528)
-				(xy 198.5205 123.304472) (xy 198.510645 123.23683) (xy 198.459636 123.132489) (xy 198.379473 123.052326)
-				(xy 198.357799 123) (xy 198.379473 122.947674) (xy 198.412833 122.914314) (xy 198.459636 122.867511)
-				(xy 198.510645 122.76317) (xy 198.5205 122.695528) (xy 198.5205 122.334472) (xy 198.510645 122.26683)
-				(xy 198.467011 122.177574) (xy 198.463502 122.121046) (xy 198.500992 122.078593) (xy 198.55752 122.075084)
-				(xy 198.57784 122.085835) (xy 198.602752 122.104485) (xy 198.602754 122.104486) (xy 198.734767 122.153724)
+				(xy 198.644533 123.89) (xy 198.580135 123.89) (xy 198.50276 123.89) (xy 198.450434 123.868326) (xy 198.42876 123.816)
+				(xy 198.450434 123.763674) (xy 198.476051 123.738057) (xy 198.52706 123.633716) (xy 198.536915 123.566074)
+				(xy 198.536915 123.205018) (xy 198.52706 123.137376) (xy 198.476051 123.033035) (xy 198.395888 122.952872)
+				(xy 198.374214 122.900546) (xy 198.395888 122.84822) (xy 198.419108 122.825) (xy 198.476051 122.768057)
+				(xy 198.52706 122.663716) (xy 198.536915 122.596074) (xy 198.536915 122.235018) (xy 198.53104 122.194697)
+				(xy 198.544943 122.139794) (xy 198.593597 122.110802) (xy 198.630128 122.114695) (xy 198.73477 122.153725)
 				(xy 198.734773 122.153726) (xy 198.793128 122.16) (xy 198.805 122.16) (xy 199.155 122.16) (xy 199.166872 122.16)
 				(xy 199.225226 122.153726) (xy 199.225232 122.153724) (xy 199.357245 122.104486) (xy 199.357246 122.104485)
 				(xy 199.470044 122.020044) (xy 199.554485 121.907246) (xy 199.554486 121.907245) (xy 199.603724 121.775232)
@@ -33975,14 +33987,13 @@
 				(xy 196.955273 120.922174) (xy 196.966675 120.933576) (xy 197.028036 120.969003) (xy 197.043361 120.980762)
 				(xy 197.517826 121.455227) (xy 197.5395 121.507553) (xy 197.5395 121.709899) (xy 197.546027 121.759485)
 				(xy 197.546028 121.759487) (xy 197.596776 121.868316) (xy 197.618326 121.889866) (xy 197.64 121.942192)
-				(xy 197.64 122.032201) (xy 197.618326 122.084527) (xy 197.540363 122.162489) (xy 197.489355 122.266828)
-				(xy 197.489355 122.266829) (xy 197.4795 122.334467) (xy 197.4795 122.695532) (xy 197.489355 122.76317)
-				(xy 197.489355 122.763171) (xy 197.540363 122.86751) (xy 197.620527 122.947674) (xy 197.642201 123)
-				(xy 197.620527 123.052326) (xy 197.540363 123.132489) (xy 197.489355 123.236828) (xy 197.489355 123.236829)
-				(xy 197.4795 123.304467) (xy 197.4795 123.665532) (xy 197.489355 123.73317) (xy 197.489355 123.733171)
-				(xy 197.540363 123.83751) (xy 197.543928 123.842503) (xy 197.542162 123.843763) (xy 197.560686 123.888485)
-				(xy 197.548993 123.925575) (xy 197.549512 123.925817) (xy 197.547675 123.929756) (xy 197.547307 123.930924)
-				(xy 197.546778 123.931678) (xy 197.496027 124.040514) (xy 197.4895 124.0901) (xy 197.4895 124.449899)
+				(xy 197.64 121.949162) (xy 197.618326 122.001488) (xy 197.556778 122.063035) (xy 197.50577 122.167374)
+				(xy 197.50577 122.167375) (xy 197.495915 122.235013) (xy 197.495915 122.596078) (xy 197.50577 122.663716)
+				(xy 197.50577 122.663717) (xy 197.556778 122.768056) (xy 197.636942 122.84822) (xy 197.658616 122.900546)
+				(xy 197.636942 122.952872) (xy 197.556778 123.033035) (xy 197.50577 123.137374) (xy 197.50577 123.137375)
+				(xy 197.495915 123.205013) (xy 197.495915 123.566078) (xy 197.50577 123.633716) (xy 197.50577 123.633717)
+				(xy 197.556778 123.738056) (xy 197.596265 123.777543) (xy 197.617939 123.829869) (xy 197.596265 123.882195)
+				(xy 197.546776 123.931683) (xy 197.496027 124.040514) (xy 197.4895 124.0901) (xy 197.4895 124.449899)
 				(xy 197.496027 124.499485) (xy 197.496028 124.499487) (xy 197.549512 124.614183) (xy 197.545939 124.615849)
 				(xy 197.555436 124.658292) (xy 197.526882 124.704824) (xy 197.479958 124.739951) (xy 197.479955 124.739954)
 				(xy 197.395515 124.852752) (xy 197.393334 124.8586) (xy 197.354739 124.900052) (xy 197.298138 124.902072)
@@ -33995,7 +34006,7 @@
 				(xy 196.521674 123.576674) (xy 196.574 123.555) (xy 197.16 123.555) (xy 197.16 123.543128) (xy 197.153726 123.484773)
 				(xy 197.153724 123.484767) (xy 197.104486 123.352754) (xy 197.104485 123.352753) (xy 197.020044 123.239955)
 				(xy 196.973118 123.204826) (xy 196.944218 123.156117) (xy 196.953879 123.115766) (xy 196.950488 123.114185)
-				(xy 196.973765 123.064264) (xy 197.003972 122.999487) (xy 197.0105 122.949901) (xy 197.010499 122.5901)
+				(xy 196.988328 123.033035) (xy 197.003972 122.999487) (xy 197.0105 122.949901) (xy 197.010499 122.5901)
 				(xy 197.003972 122.540513) (xy 196.953224 122.431684) (xy 196.872174 122.350634) (xy 196.8505 122.298308)
 				(xy 196.8505 121.553854) (xy 196.850499 121.553853) (xy 196.826615 121.464716) (xy 196.826614 121.464712)
 				(xy 196.818104 121.449972) (xy 196.78047 121.384788) (xy 196.672174 121.276492) (xy 196.6505 121.224166)
