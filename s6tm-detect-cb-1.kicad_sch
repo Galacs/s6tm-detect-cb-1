@@ -11881,6 +11881,16 @@
 		)
 		(uuid "12ba92b4-67a4-458a-9f81-b6a9d0baeb1a")
 	)
+	(label "SCL"
+		(at 185.42 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "16157f32-a4f2-46db-ba0b-dc43b933c7dd")
+	)
 	(label "D-"
 		(at 196.85 68.58 180)
 		(effects
@@ -11920,16 +11930,6 @@
 			(justify right bottom)
 		)
 		(uuid "1f7abef0-82a4-427f-8f03-cb10298cc91e")
-	)
-	(label "SCL"
-		(at 193.04 96.52 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1f864530-2c10-4a68-ba57-41802f20007a")
 	)
 	(label "BTN"
 		(at 237.49 111.76 180)
@@ -12030,16 +12030,6 @@
 			(justify left bottom)
 		)
 		(uuid "4d2f63e3-9e5a-4646-8ba9-5ad3cd1b1873")
-	)
-	(label "SDA"
-		(at 193.04 99.06 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4f99a783-3c2e-4aa7-819a-ca66e7a8eca9")
 	)
 	(label "GPIO13"
 		(at 191.77 121.92 0)
@@ -12420,6 +12410,16 @@
 			(justify right bottom)
 		)
 		(uuid "f205d2d8-2efe-4f8d-b60b-ab0f1476b0bf")
+	)
+	(label "SDA"
+		(at 185.42 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f21e660c-f5d6-4a8c-b735-4f92da3e5da6")
 	)
 	(label "SCL"
 		(at 280.67 76.2 180)
