@@ -25300,6 +25300,18 @@
 			(justify left bottom mirror)
 		)
 	)
+	(gr_text "JLCJLCJLCJLC"
+		(at 176.5 128.75 0)
+		(layer "B.SilkS")
+		(uuid "6aa8d2a6-1803-42a9-bd99-d0a435e7408f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom mirror)
+		)
+	)
 	(gr_text "Rémi Ait-Younes 26-07"
 		(at 186.887142 117.5 0)
 		(layer "B.SilkS")
