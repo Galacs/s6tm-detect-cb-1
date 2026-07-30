@@ -13,7 +13,12 @@ Carrier board 1 for the detect series
 
 ## Top preview
 
+<img width="1013" height="852" alt="image" src="https://github.com/user-attachments/assets/f603e500-7390-4452-b988-957e856c42a0" />
+
 ## Preview 3d render
+
+<img width="1077" height="843" alt="image" src="https://github.com/user-attachments/assets/8e58046c-3156-4138-aa38-8d9374ac05a4" />
+<img width="746" height="661" alt="image" src="https://github.com/user-attachments/assets/59d72599-a54d-4d5d-b0b6-0f84c2d720d1" />
 
 ## Pin definitions
 
