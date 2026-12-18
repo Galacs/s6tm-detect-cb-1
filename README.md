@@ -1,5 +1,7 @@
 # S6TM Detect Carrier 1
 
+*2026-07-22 - 2026-07-30*
+
 Carrier board 1 for the detect series
 
 ## IC List
@@ -10,6 +12,11 @@ Carrier board 1 for the detect series
 - SN65HVD230DR (CAN transceiver)
 - WS2812B (RGB addressable led)
 - HTU21D (Temperature and humidity)
+
+## Related repositories
+
+- [Galacs/s6tm-detect-air-1](https://github.com/Galacs/s6tm-detect-air-1) (S6TM detect board)
+- [Galacs/s6tm-detect-cb-2](https://github.com/Galacs/s6tm-detect-cb-2) (S6TM detect board)
 
 ## Top preview
 
